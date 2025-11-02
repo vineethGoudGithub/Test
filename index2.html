@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BOGO Pricing</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <div class="card" role="region" aria-label="BOGO Pricing Options">
+        <h2>YAY! It’s BOGO</h2>
+
+        <label for="oneUnit" class="plan" aria-describedby="desc-one" role="radio" aria-checked="true" tabindex="0">
+            <input type="radio" id="oneUnit" name="units" value="1" checked />
+            <div class="radio-button">
+                <span class="custom-radio" aria-hidden="true"></span>
+                <div class="left-content">
+                    <span class="plan-label">1 Unit</span>
+                    <span class="discount-badge" aria-label="10 percent off">10% Off</span>
+                    <span id="desc-one" class="subtext">Standard Price</span>
+                </div>
+            </div>
+            <div class="price-block">
+                <div>$10.00 USD</div>
+                <div class="old-price" aria-label="Original price">$24.00 USD</div>
+            </div>
+        </label>
+
+        <label for="twoUnits" class="plan popular-label" aria-describedby="desc-two" role="radio" aria-checked="false" tabindex="0">
+            <input type="radio" id="twoUnits" name="units" value="2" />
+            <div class="popular-badge" aria-hidden="true">MOST POPULAR</div>
+            <div class="radio-button">
+                <span class="custom-radio" aria-hidden="true"></span>
+                <div class="left-content">
+                    <span class="plan-label">2 Unit</span>
+                    <span class="discount-badge" aria-label="20 percent off">20% Off</span>
+                </div>
+            </div>
+            <div class="price-block">
+                <div>$18.00 USD</div>
+                <div class="old-price" aria-label="Original price">$24.00 USD</div>
+            </div>
+        </label>
+
+        <div class="options-container two-options" aria-live="polite" aria-atomic="true">
+            <div class="selection-headers">
+                <span class="header-size">Size</span>
+                <span class="header-colour">Colour</span>
+            </div>
+
+            <div class="choice-row">
+                <div class="choice-number">#1</div>
+                <select class="choice-select size-select">
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                </select>
+                <select class="choice-select colour-select">
+                    <option>Black</option>
+                    <option>White</option>
+                    <option>Red</option>
+                    <option>Blue</option>
+                </select>
+            </div>
+
+            <div class="choice-row">
+                <div class="choice-number">#2</div>
+                <select class="choice-select size-select">
+                    <option>S</option>
+                    <option>M</option>
+                    <option>L</option>
+                </select>
+                <select class="choice-select colour-select">
+                    <option>Colour</option>
+                    <option>Black</option>
+                    <option>White</option>
+                    <option>Red</option>
+                    <option>Blue</option>
+                </select>
+            </div>
+        </div>
+
+        <label for="threeUnits" class="plan" aria-describedby="desc-three" role="radio" aria-checked="false" tabindex="0">
+            <input type="radio" id="threeUnits" name="units" value="3" />
+            <div class="radio-button">
+                <span class="custom-radio" aria-hidden="true"></span>
+                <div class="left-content">
+                    <span class="plan-label">3 Unit</span>
+                    <span class="discount-badge" aria-label="30 percent off">30% Off</span>
+                </div>
+            </div>
+            <div class="price-block">
+                <div>$24.00 USD</div>
+                <div class="old-price" aria-label="Original price">$24.00 USD</div>
+            </div>
+        </label>
+
+        <div class="footer">
+            <div>Free Delivery</div>
+            <div class="total" id="totalPrice">Total : $10.00 USD</div>
+        </div>
+
+        <button class="add-to-cart" type="button" aria-label="Add selected items to cart">Add to Cart</button>
+
+        <div class="powered" aria-hidden="true">@ Powered by Pumper</div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
